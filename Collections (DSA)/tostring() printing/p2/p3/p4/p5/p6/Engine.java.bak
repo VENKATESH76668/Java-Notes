@@ -1,0 +1,9 @@
+class Engine 
+{
+	private Car car;
+	private Petrol petrol;
+	void Start(){
+		car.petrol.consume();
+	}
+
+}

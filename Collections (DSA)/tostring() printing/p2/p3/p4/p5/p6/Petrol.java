@@ -1,0 +1,5 @@
+class Petrol
+{
+	void consume(){
+	}
+}
